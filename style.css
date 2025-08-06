@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.header {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+.header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  margin-right: 20px;
+  object-fit: cover;
+  border: 2px solid #555;
+}
+.header-info h1 {
+  margin: 0;
+  font-size: 28px;
+}
+.header-info p {
+  margin: 5px 0;
+  color: #555;
+}
+section {
+  margin-bottom: 30px;
+}
+h2 {
+  color: #007acc;
+  border-left: 5px solid #007acc;
+  padding-left: 10px;
+}
+ul {
+  list-style-type: disc;
+  margin-left: 20px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+a {
+  color: #007acc;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.skills-list li {
+  display: inline-block;
+  background: #eef;
+  margin: 5px;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
